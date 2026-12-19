@@ -1,0 +1,12 @@
+{
+  "name": "liquidation-hub",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.16" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node --test",
+    "loyverse:check": "node --env-file-if-exists=.env scripts/loyverse-preflight.mjs",
+    "check": "node --check server.mjs && node --check store.mjs && node --check loyverse.mjs && node --check staff.mjs && node --check wholesale.mjs && node --check notifications.mjs && node --check public/app.js"
+  }
+}
